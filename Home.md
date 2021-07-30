@@ -5,21 +5,22 @@ Anyone looking to understand the codebase and how to contribute can use this to 
 ***
 
 ## Table of Contents:
-1. Project Details
-    1. [Code style](code-style)
-    1. [Architecture details and guidelines](architecture)
 
-1. Development Processes
-    1. [Bug Reporting](dev/bugs)
-    1. [Adding tasks to backlog](dev/tasks)
-    1. [Testing procedures](dev/testing)
-    1. [Version Control/Git procedures](dev/vcs)
-    1. [Deploying](dev/deploying)
-    1. [Worked example workflow](dev/example)
+### Project Details
+* [Code style](code-style)
+* [Architecture details and guidelines](architecture)
+
+### Development Processes
+* [Bug Reporting](dev/bugs)
+* [Adding tasks to backlog](dev/tasks)
+* [Testing procedures](dev/testing)
+* [Version Control/Git procedures](dev/vcs)
+* [Deploying](dev/deploying)
+* [Worked example workflow](dev/example)
 
 
-1. Team Meetings
-    1. [Agenda Template](meetings/templates/agenda)
-    1. [Meetings Template](meetings/templates/minutes)
-    1. [Previous Meetings](meetings/previous)
+### Team Meetings
+* [Agenda Template](meetings/templates/agenda)
+* [Meetings Template](meetings/templates/minutes)
+* [Previous Meetings](meetings/previous)
 
