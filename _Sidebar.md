@@ -6,7 +6,12 @@ Key Links:
 * [Code style](code-style)
 * [Architecture details and guidelines](architecture)
 
+### Pull Request processes
+* [Pull Request Owner Checklist](pr/owner)
+* [Pull Request Reviewer Checklist](pr/reviewer)
+
 ### Development Processes
+* [Development setup](dev/setup)
 * [Bug Reporting](dev/bugs)
 * [Adding tasks to backlog](dev/tasks)
 * [Testing procedures](dev/testing)
@@ -19,3 +24,4 @@ Key Links:
 * [Agenda Template](meetings/templates/agenda)
 * [Meetings Template](meetings/templates/minutes)
 * [Previous Meetings](meetings/previous)
+
