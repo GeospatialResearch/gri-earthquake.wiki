@@ -10,7 +10,12 @@ Anyone looking to understand the codebase and how to contribute can use this to 
 * [Code style](code-style)
 * [Architecture details and guidelines](architecture)
 
+### Pull Request processes
+* [Pull Request Owner Checklist](pr/owner)
+* [Pull Request Reviewer Checklist](pr/reviewer)
+
 ### Development Processes
+* [Development setup](dev/setup)
 * [Bug Reporting](dev/bugs)
 * [Adding tasks to backlog](dev/tasks)
 * [Testing procedures](dev/testing)
