@@ -3,25 +3,25 @@ Key Links:
 ## [Home](.)
 
 ### Project Details
-* [Code style](code-style)
-* [Architecture details and guidelines](architecture)
+* [Code style](dev/Code-style.md)
+* [Architecture details and guidelines](dev/Architecture.md)
 
 ### Pull Request processes
-* [Pull Request Owner Checklist](pr/owner)
-* [Pull Request Reviewer Checklist](pr/reviewer)
+* [Pull Request Owner Checklist](pr/Owner.md)
+* [Pull Request Reviewer Checklist](pr/Reviewer.md)
 
 ### Development Processes
-* [Development setup](dev/setup)
-* [Bug Reporting](dev/bugs)
-* [Adding tasks to backlog](dev/tasks)
-* [Testing procedures](dev/testing)
-* [Version Control/Git procedures](dev/vcs)
-* [Deploying](dev/deploying)
-* [Worked example workflow](dev/example)
+* [Development setup](dev/Setup.md)
+* [Bug Reporting](dev/Bugs.md)
+* [Adding tasks to backlog](dev/Tasks.md)
+* [Testing procedures](dev/Testing.md)
+* [Version Control/Git procedures](dev/Vcs.md)
+* [Deploying](dev/Deploying.md)
+* [Worked example workflow](dev/Example.md)
 
 
 ### Team Meetings
-* [Agenda Template](meetings/templates/agenda)
-* [Meetings Template](meetings/templates/minutes)
-* [Previous Meetings](meetings/previous)
+* [Agenda Template](meetings/templates/Agenda.md)
+* [Meetings Template](meetings/templates/Minutes.md)
+* [Previous Meetings](meetings/Previous.md)
 
